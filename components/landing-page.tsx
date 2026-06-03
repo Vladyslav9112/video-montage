@@ -21,7 +21,12 @@ import {
   X,
   Zap,
 } from "lucide-react";
-import { motion, useMotionTemplate, useScroll, useTransform } from "framer-motion";
+import {
+  motion,
+  useMotionTemplate,
+  useScroll,
+  useTransform,
+} from "framer-motion";
 import { useState } from "react";
 
 const navItems = [
@@ -35,42 +40,50 @@ const navItems = [
 const services = [
   {
     title: "Монтаж відео",
-    description: "Динамічний, чистий і логічний монтаж для роликів будь-якого формату.",
+    description:
+      "Динамічний, чистий і логічний монтаж для роликів будь-якого формату.",
     icon: Scissors,
   },
   {
     title: "Монтаж YouTube відео",
-    description: "Структура, темп, перебивки, титри та утримання уваги глядача.",
+    description:
+      "Структура, темп, перебивки, титри та утримання уваги глядача.",
     icon: Play,
   },
   {
     title: "Монтаж Reels та Shorts",
-    description: "Короткі відео з сильним початком, ритмом і візуальними акцентами.",
+    description:
+      "Короткі відео з сильним початком, ритмом і візуальними акцентами.",
     icon: Zap,
   },
   {
     title: "Рекламні відео",
-    description: "Відео для запусків, брендів, експертів і продажів у соцмережах.",
+    description:
+      "Відео для запусків, брендів, експертів і продажів у соцмережах.",
     icon: BadgeCheck,
   },
   {
     title: "Кольорокорекція",
-    description: "Єдиний кінематографічний вигляд, коректний тон шкіри та атмосфера.",
+    description:
+      "Єдиний кінематографічний вигляд, коректний тон шкіри та атмосфера.",
     icon: Sparkles,
   },
   {
     title: "Motion Graphics",
-    description: "Анімовані титри, графіка, виділення деталей і фірмові переходи.",
+    description:
+      "Анімовані титри, графіка, виділення деталей і фірмові переходи.",
     icon: Wand2,
   },
   {
     title: "Обробка звуку",
-    description: "Очищення голосу, баланс музики, шумозниження та фінальне зведення.",
+    description:
+      "Очищення голосу, баланс музики, шумозниження та фінальне зведення.",
     icon: Headphones,
   },
   {
     title: "Повний цикл постпродакшену",
-    description: "Від чорнового матеріалу до готового відео у потрібних форматах.",
+    description:
+      "Від чорнового матеріалу до готового відео у потрібних форматах.",
     icon: Clapperboard,
   },
 ];
@@ -165,7 +178,11 @@ function SectionIntro({
       <h2 className="font-[var(--font-manrope)] text-3xl font-semibold text-[#F5F5F5] sm:text-4xl md:text-5xl">
         {title}
       </h2>
-      {text ? <p className="mt-5 text-base leading-8 text-[#BDBDBD] md:text-lg">{text}</p> : null}
+      {text ? (
+        <p className="mt-5 text-base leading-8 text-[#BDBDBD] md:text-lg">
+          {text}
+        </p>
+      ) : null}
     </motion.div>
   );
 }
@@ -192,7 +209,11 @@ export function LandingPage() {
         className="fixed left-0 right-0 top-0 z-50 border-b border-white/10"
       >
         <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 sm:px-6 lg:px-8">
-          <a href="#home" onClick={closeMenu} className="group flex items-center gap-3">
+          <a
+            href="#home"
+            onClick={closeMenu}
+            className="group flex items-center gap-3"
+          >
             <span className="flex size-10 items-center justify-center border border-[#D6C4A8]/45 bg-[#1B1B1B] text-[#D6C4A8]">
               <Clapperboard size={19} />
             </span>
@@ -263,7 +284,10 @@ export function LandingPage() {
         ) : null}
       </motion.header>
 
-      <section id="home" className="noise-overlay relative min-h-screen overflow-hidden pt-20">
+      <section
+        id="home"
+        className="noise-overlay relative min-h-screen overflow-hidden pt-20"
+      >
         <motion.div style={{ y: heroY }} className="absolute inset-0">
           <Image
             src="/hero-studio.png"
@@ -283,7 +307,11 @@ export function LandingPage() {
             <motion.h1
               initial={{ opacity: 0, y: 42 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.85, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
+              transition={{
+                duration: 0.85,
+                delay: 0.12,
+                ease: [0.22, 1, 0.36, 1],
+              }}
               className="font-[var(--font-manrope)] text-4xl font-semibold leading-[1.05] text-[#F5F5F5] sm:text-5xl md:text-7xl"
             >
               Професійний відеомонтаж, який допомагає вашому контенту виділятися
@@ -291,11 +319,16 @@ export function LandingPage() {
             <motion.p
               initial={{ opacity: 0, y: 32 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.85, delay: 0.35, ease: [0.22, 1, 0.36, 1] }}
+              transition={{
+                duration: 0.85,
+                delay: 0.35,
+                ease: [0.22, 1, 0.36, 1],
+              }}
               className="mt-7 max-w-2xl text-base leading-8 text-[#BDBDBD] sm:text-lg"
             >
-              Створюю якісний відеоконтент для бізнесу, блогерів та особистих брендів. Від монтажу до
-              фінальної обробки — беру на себе весь процес.
+              Створюю якісний відеоконтент для бізнесу, блогерів та особистих
+              брендів. Від монтажу до фінальної обробки — беру на себе весь
+              процес.
             </motion.p>
             <motion.div
               initial={{ opacity: 0, y: 28 }}
@@ -308,7 +341,10 @@ export function LandingPage() {
                 className="group inline-flex items-center justify-center gap-3 bg-[#D6C4A8] px-7 py-4 text-sm font-bold text-[#111111] transition hover:bg-[#F5F5F5]"
               >
                 Обговорити проєкт
-                <ArrowRight size={17} className="transition group-hover:translate-x-1" />
+                <ArrowRight
+                  size={17}
+                  className="transition group-hover:translate-x-1"
+                />
               </a>
               <a
                 href="https://t.me/KyivKstudio"
@@ -322,7 +358,10 @@ export function LandingPage() {
         </div>
       </section>
 
-      <section id="about" className="relative px-5 py-24 sm:px-6 md:py-32 lg:px-8">
+      <section
+        id="about"
+        className="relative px-5 py-24 sm:px-6 md:py-32 lg:px-8"
+      >
         <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[0.95fr_1.05fr] lg:items-center">
           <motion.div
             variants={fadeUp}
@@ -338,7 +377,9 @@ export function LandingPage() {
             <div className="absolute bottom-12 left-1/2 h-28 w-52 -translate-x-1/2 border border-white/10 bg-[#111111]/75 backdrop-blur-md" />
             <div className="absolute bottom-20 left-1/2 flex -translate-x-1/2 items-center gap-3 text-[#D6C4A8]">
               <Clapperboard size={26} />
-              <span className="text-sm font-semibold uppercase tracking-[0.24em]">Монтажер</span>
+              <span className="text-sm font-semibold uppercase tracking-[0.24em]">
+                Монтажер
+              </span>
             </div>
           </motion.div>
 
@@ -356,26 +397,38 @@ export function LandingPage() {
               Про мене
             </h2>
             <p className="mt-6 text-base leading-8 text-[#BDBDBD] md:text-lg">
-              Я допомагаю клієнтам перетворювати відзнятий матеріал на зрозумілий, емоційний і
-              комерційно сильний контент для соціальних мереж, YouTube, презентацій та бізнесу.
-              Працюю з темпом, драматургією, кольором, звуком і фінальною подачею, щоб відео не
+              Я допомагаю клієнтам перетворювати відзнятий матеріал на
+              зрозумілий, емоційний і комерційно сильний контент для соціальних
+              мереж, YouTube, презентацій та бізнесу. Працюю з темпом,
+              драматургією, кольором, звуком і фінальною подачею, щоб відео не
               просто виглядало охайно, а виконувало свою задачу.
             </p>
             <div className="mt-9 grid gap-4 sm:grid-cols-2">
-              {["Досвід роботи", "Індивідуальний підхід", "Робота на результат", "Дотримання дедлайнів"].map(
-                (item) => (
-                  <div key={item} className="flex items-center gap-3 border border-white/10 bg-[#1B1B1B] p-4">
-                    <CheckCircle2 className="shrink-0 text-[#D6C4A8]" size={20} />
-                    <span className="text-sm font-medium text-[#F5F5F5]">{item}</span>
-                  </div>
-                ),
-              )}
+              {[
+                "Досвід роботи",
+                "Індивідуальний підхід",
+                "Робота на результат",
+                "Дотримання дедлайнів",
+              ].map((item) => (
+                <div
+                  key={item}
+                  className="flex items-center gap-3 border border-white/10 bg-[#1B1B1B] p-4"
+                >
+                  <CheckCircle2 className="shrink-0 text-[#D6C4A8]" size={20} />
+                  <span className="text-sm font-medium text-[#F5F5F5]">
+                    {item}
+                  </span>
+                </div>
+              ))}
             </div>
           </motion.div>
         </div>
       </section>
 
-      <section id="services" className="bg-[#151515] px-5 py-24 sm:px-6 md:py-32 lg:px-8">
+      <section
+        id="services"
+        className="bg-[#151515] px-5 py-24 sm:px-6 md:py-32 lg:px-8"
+      >
         <div className="mx-auto max-w-7xl">
           <SectionIntro
             eyebrow="Точна робота з кадром"
@@ -402,7 +455,9 @@ export function LandingPage() {
                   <h3 className="font-[var(--font-manrope)] text-xl font-semibold text-[#F5F5F5]">
                     {service.title}
                   </h3>
-                  <p className="mt-4 text-sm leading-7 text-[#BDBDBD]">{service.description}</p>
+                  <p className="mt-4 text-sm leading-7 text-[#BDBDBD]">
+                    {service.description}
+                  </p>
                 </motion.article>
               );
             })}
@@ -427,8 +482,12 @@ export function LandingPage() {
                   className="border border-white/10 bg-[#1B1B1B] p-6"
                 >
                   <Icon className="mb-6 text-[#D6C4A8]" size={26} />
-                  <h3 className="font-[var(--font-manrope)] text-xl font-semibold">{reason.title}</h3>
-                  <p className="mt-3 text-sm leading-7 text-[#BDBDBD]">{reason.description}</p>
+                  <h3 className="font-[var(--font-manrope)] text-xl font-semibold">
+                    {reason.title}
+                  </h3>
+                  <p className="mt-3 text-sm leading-7 text-[#BDBDBD]">
+                    {reason.description}
+                  </p>
                 </motion.div>
               );
             })}
@@ -436,7 +495,10 @@ export function LandingPage() {
         </div>
       </section>
 
-      <section id="work" className="bg-[#151515] px-5 py-24 sm:px-6 md:py-32 lg:px-8">
+      <section
+        id="work"
+        className="bg-[#151515] px-5 py-24 sm:px-6 md:py-32 lg:px-8"
+      >
         <div className="mx-auto max-w-7xl">
           <SectionIntro
             eyebrow="Портфоліо"
@@ -444,7 +506,11 @@ export function LandingPage() {
             text="Для збереження конфіденційності клієнтів приклади робіт надсилаються особисто. Напишіть мені та отримайте добірку релевантних кейсів."
           />
           <div className="grid gap-5 md:grid-cols-3">
-            {["Контент для брендів", "YouTube та експертні відео", "Reels, Shorts, реклама"].map((title, index) => (
+            {[
+              "Контент для брендів",
+              "YouTube та експертні відео",
+              "Reels, Shorts, реклама",
+            ].map((title, index) => (
               <motion.article
                 key={title}
                 variants={fadeUp}
@@ -474,12 +540,15 @@ export function LandingPage() {
                   </div>
                 </div>
                 <div className="relative mt-52">
-                  <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#D6C4A8]">{title}</p>
+                  <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#D6C4A8]">
+                    {title}
+                  </p>
                   <h3 className="mt-4 font-[var(--font-manrope)] text-2xl font-semibold">
                     Приклади робіт доступні за запитом
                   </h3>
                   <p className="mt-4 text-sm leading-7 text-[#BDBDBD]">
-                    Напишіть мені та отримайте добірку релевантних кейсів під ваш формат.
+                    Напишіть мені та отримайте добірку релевантних кейсів під
+                    ваш формат.
                   </p>
                 </div>
               </motion.article>
@@ -490,7 +559,10 @@ export function LandingPage() {
 
       <section className="px-5 py-24 sm:px-6 md:py-32 lg:px-8">
         <div className="mx-auto max-w-5xl">
-          <SectionIntro eyebrow="Від ідеї до фіналу" title="Як проходить співпраця" />
+          <SectionIntro
+            eyebrow="Від ідеї до фіналу"
+            title="Як проходить співпраця"
+          />
           <div className="relative">
             <div className="absolute left-5 top-0 hidden h-full w-px bg-[#D6C4A8]/25 md:block" />
             <div className="space-y-5">
@@ -508,7 +580,9 @@ export function LandingPage() {
                     {String(index + 1).padStart(2, "0")}
                   </div>
                   <div className="border border-white/10 bg-[#1B1B1B] p-6 transition hover:border-[#D6C4A8]/45">
-                    <h3 className="font-[var(--font-manrope)] text-xl font-semibold">{step}</h3>
+                    <h3 className="font-[var(--font-manrope)] text-xl font-semibold">
+                      {step}
+                    </h3>
                   </div>
                 </motion.div>
               ))}
@@ -549,10 +623,15 @@ export function LandingPage() {
                   </button>
                   <motion.div
                     initial={false}
-                    animate={{ height: isOpen ? "auto" : 0, opacity: isOpen ? 1 : 0 }}
+                    animate={{
+                      height: isOpen ? "auto" : 0,
+                      opacity: isOpen ? 1 : 0,
+                    }}
                     className="overflow-hidden"
                   >
-                    <p className="px-5 pb-5 text-sm leading-7 text-[#BDBDBD] sm:text-base">{item.answer}</p>
+                    <p className="px-5 pb-5 text-sm leading-7 text-[#BDBDBD] sm:text-base">
+                      {item.answer}
+                    </p>
                   </motion.div>
                 </motion.div>
               );
@@ -561,7 +640,10 @@ export function LandingPage() {
         </div>
       </section>
 
-      <section id="contact" className="relative bg-[#151515] px-5 py-24 sm:px-6 md:py-32 lg:px-8">
+      <section
+        id="contact"
+        className="relative bg-[#151515] px-5 py-24 sm:px-6 md:py-32 lg:px-8"
+      >
         <div className="absolute inset-0 cinematic-grid opacity-20" />
         <div className="relative mx-auto grid max-w-7xl gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-start">
           <motion.div
@@ -638,7 +720,10 @@ export function LandingPage() {
                 className="group inline-flex min-h-13 items-center justify-center gap-3 bg-[#D6C4A8] px-6 py-4 text-sm font-bold text-[#111111] transition hover:bg-[#F5F5F5]"
               >
                 Надіслати заявку
-                <Send size={17} className="transition group-hover:translate-x-1" />
+                <Send
+                  size={17}
+                  className="transition group-hover:translate-x-1"
+                />
               </button>
             </div>
           </motion.form>
@@ -648,7 +733,7 @@ export function LandingPage() {
       <footer className="border-t border-white/10 bg-[#111111] px-5 py-10 sm:px-6 lg:px-8">
         <div className="mx-auto flex max-w-7xl flex-col gap-6 text-sm text-[#BDBDBD] md:flex-row md:items-center md:justify-between">
           <div>
-            <p>© 2026. Усі права захищено.</p>
+            <p>© 2021. Усі права захищено.</p>
           </div>
           <div className="flex flex-wrap gap-3">
             <a
